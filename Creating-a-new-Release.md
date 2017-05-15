@@ -1,5 +1,3 @@
-# Creating a new Release
-
 After every regular `git push`, artifacts are deployed to OSS Sonatype snapshot server as snapshots.
 
 In order to create a new release, you need to tag the master branch with release number (please use [semantic versioning](http://semver.org/))  
