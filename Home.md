@@ -5,7 +5,7 @@ In order to create a new release, you need to tag the master branch with release
  **Deploy script will automatically set version in pom to the one specified in tag before deployment.**  
 
 For example:  
-If you `git tag 1.1.1` and `git push --tags` afterwards, you will have `1.1.1` version of your library available at Maven Central. Make sure you create a tag on master. Tagging a branch will not deploy the artifact to Maven.
+If you `git tag 1.1.1` and `git push --tags` afterwards, you will have `1.1.1` version of your library available at Maven Central. **Make sure you create a tag on master. Tagging a branch will not deploy the artifact to Maven.**
 
 *Note: after releasing artifact will be available in several hours in Maven Central (https://search.maven.org/), but synchronization with Maven repo (https://mvnrepository.com/) could take more time*
 
